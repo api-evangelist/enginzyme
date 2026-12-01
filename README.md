@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enginzyme is a Stockholm‑based biotech company that develops patented enzyme immobilisation technology to enable sustainable biomanufacturing. Their platform creates stable biocatalysts for multi‑step chemical processes, helping industries reduce energy use and environmental impact while scaling production of novel chemicals and materials.
+Enginzyme is a Stockholm‑based biotech company that develops patented enzyme immobilisation technology to enable sustainable biomanufacturing without living organisms. Their platform creates stable biocatalysts for multi‑step chemical processes, helping industries reduce energy use and environmental impact. Enginzyme offers solutions, products, and services to accelerate the chemical sector’s transition to greener manufacturing.
 
-**Areas:** Biotech · Enzyme · Biomanufacturing · Sustainability · Sweden · Company
+**Areas:** Biotechnology · Enzyme · Biomanufacturing · Sustainable · Stockholm
 
 ## Enginzyme on APIs.io
 
@@ -87,21 +87,19 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://enginzyme.com)
-- [Support](https://enginzyme.com/contact)
-- [Blog](https://enginzyme.com/news)
 - [Privacy policy](https://enginzyme.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 6.3** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 5.0** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 7.1 |
+| Developer ergonomics | 0.0 |
 | Access clarity | 8.5 |
 
 **Agent readiness 3.0** — human-only
